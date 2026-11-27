@@ -22,6 +22,8 @@ project:
     - "2026/final/*.qmd"
     - "2026/weeks/open_ocean/*.qmd"
     - "2026/weeks/urban_ecology/*.qmd"
+    - "2026/weeks/fish_and_fisheries/*.qmd"
+    - "2026/weeks/climate_change/*.qmd"
 
 
 website:
@@ -148,6 +150,20 @@ website:
            contents:
              - href: 2026/weeks/urban_ecology/page.qmd
                text: 👨‍🏫 Lecture Material    
+
+         - href: 2026/weeks/fish_and_fisheries/page.qmd
+           text: "Week 13 - Fisheries Ecology: 11/30/2026"
+           contents:
+             - href: 2026/weeks/fish_and_fisheries/page.qmd
+               text: 👨‍🏫 Lecture Material    
+ 
+         - href: 2026/weeks/climate_change/page.qmd
+           text: "Week 14 - Climate Change: 12/7/2026"
+           contents:
+             - href: 2026/weeks/climate_change/page.qmd
+               text: 👨‍🏫 Lecture Material    
+ 
+ 
  
   navbar:
     background: primary

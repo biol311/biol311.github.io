@@ -1,0 +1,34 @@
+---
+title: "🗓️ Week 14 - Climate Change in the Ocean"
+---
+
+## 🌊 🦀 Tides for this week
+```{r}
+#| warning: false 
+#| message: false
+#| echo: false
+#list.dirs("../../..")
+source("../../../helpers/make_tideplot.R")
+make_tideplot("2026-12-07")
+```
+
+In this week, we'll talk about climate change - what is it and how is it affecting our oceans. We'll look at multiple mechanisms and how they might or might not be affecting the oceans. In particular, we'll take a local focus and look at the Gulf of Maine.
+
+## 👨‍🏫 Lecture Slides 
+
+You can find the powerpoint file of the slides [here](https://files.celp-lab.org/biol311/lectures/climate_change_in_the_gom.pptx). 
+
+## ✍️ Coursework
+
+For lecture, please read [this chapter from Bruno and colleagues](https://files.celp-lab.org/biol311/readings/climate_change/MCEC_19_climate_change.pdf).
+
+For our final discussion let's read [@ortiz-villaMarineProtectedAreas2025](https://files.celp-lab.org/biol311/readings/climate_change/Ortiz-Villa%20et%20al.%20-%202025%20-%20Marine%20protected%20areas%20enhance%20climate%20resilience%20to%20severe%20marine%20heatwaves%20for%20kelp%20forests.pdf)
+
+
+## 🧠🐛❓ Would you like to know more?
+
+
+## 📚  References
+
+::: {#refs}
+:::

@@ -1,0 +1,36 @@
+---
+title: "🗓️ Week 13 - Fisheries Ecology"
+---
+
+## 🌊 🦀 Tides for this week
+```{r}
+#| warning: false 
+#| message: false
+#| echo: false
+#list.dirs("../../..")
+source("../../../helpers/make_tideplot.R")
+make_tideplot("2026-11-30")
+```
+
+In this week we will discuss fisheries biology and ecology. We're going to look at fishing from the perspective of marine ecology - what does it do, how does it work, how can we see ourselves as members of an ecosystem, and how is fisheries management adapting to a rapidly changing world.
+
+## 👨‍🏫 Lecture Slides 
+
+You can find the powerpoint file of the slides [here](https://files.celp-lab.org/biol311/lectures/13_fishing.pptx). 
+
+## ✍️ Coursework
+
+This is a fun week, full of people who disagree with each other in fairly fundamental ways. As a background, read [this wonderful review by Ray Hilborn and colleagues](https://files.celp-lab.org/biol311/readings/fishing/Hilborn_et_al_2003_annurev.energy.28.050302.105509.pdf). BUT temper your enthusiasm with [this piece from Boris Worm and Ram Meyers from the same year](https://files.celp-lab.org/biol311/readings/fishing/myers_worm_nature_2003.pdf) (it's short).
+
+ 
+Did they ever figure it out? Where are we now? Who knows! Will reveal at Lecture!
+
+As for Wednesday, read [Ovando et al 2021](https://files.celp-lab.org/biol311/readings/fishing/Ovando%20et%20al.%20-%202021%20-%20Assessing%20the%20population-level%20conservation%20effects%20of%20marine%20protected%20areas.pdf) and I look forward to a spirited discussion!
+
+## 🧠🐛❓ Would you like to know more?
+
+
+## 📚  References
+
+::: {#refs}
+:::
