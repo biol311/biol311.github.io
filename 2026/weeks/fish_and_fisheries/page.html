@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>🗓️ Week 13 - Fisheries Ecology – Biology 311/312: Marine Biology and Ecology</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../../">
+<link href="../../../2026/weeks/climate_change/page.html" rel="next">
+<link href="../../../2026/weeks/urban_ecology/page.html" rel="prev">
+<link href="../../../figures/icons/course_favicon.png" rel="icon" type="image/png">
+<script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../../site_libs/bootstrap/bootstrap-f990d32d8ef6730096809c5c8a6c49ea.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/quarto-contrib/fontawesome6-6.7.2/all.min.css" rel="stylesheet">
+<link href="../../../site_libs/quarto-contrib/fontawesome6-6.7.2/latex-fontsize.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<link href="../../../site_libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet">
+<script src="../../../site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+<script src="../../../site_libs/plotly-binding-4.12.1/plotly.js"></script>
+<script src="../../../site_libs/typedarray-0.1/typedarray.min.js"></script>
+<script src="../../../site_libs/jquery-3.5.1/jquery.min.js"></script>
+<link href="../../../site_libs/crosstalk-1.2.2/css/crosstalk.min.css" rel="stylesheet">
+<script src="../../../site_libs/crosstalk-1.2.2/js/crosstalk.min.js"></script>
+<link href="../../../site_libs/plotly-htmlwidgets-css-2.25.2/plotly-htmlwidgets.css" rel="stylesheet">
+<script src="../../../site_libs/plotly-main-2.25.2/plotly-latest.min.js"></script>
+
+
+<link rel="stylesheet" href="../../../css/custom_style.css">
+<link rel="stylesheet" href="../../../css/syllabus.css">
+<meta property="og:title" content="🗓️ Week 13 - Fisheries Ecology – Biology 311/312: Marine Biology and Ecology">
+<meta property="og:description" content="">
+<meta property="og:site_name" content="Biology 311/312: Marine Biology and Ecology">
+<meta name="twitter:title" content="🗓️ Week 13 - Fisheries Ecology – Biology 311/312: Marine Biology and Ecology">
+<meta name="twitter:description" content="">
+<meta name="twitter:creator" content="@<twitter-handle>">
+<meta name="twitter:site" content="\@<twitter-handle>">
+<meta name="twitter:card" content="summary">
+</head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../../index.html">
+    <span class="navbar-title">Biology 311/312: Marine Biology and Ecology</span>
+    </a>
+  </div>
+        <div class="quarto-navbar-tools tools-end">
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+          <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../../2026/weeks/week01/page.html">🗓️ Weeks</a></li><li class="breadcrumb-item"><a href="../../../2026/weeks/fish_and_fisheries/page.html">Week 13 - Fisheries Ecology: 11/30/2026</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">🏠 Home</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://docs.google.com/document/d/16_qAslz3CDlSPTsFBsmzh6FoDt7uzTt2/" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">📓 Lecture Syllabus</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://docs.google.com/document/d/1vMw3Eo8mr_z8M7ODZBupIUsYICyxFZ--/" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">📓 Lab Syllabus</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/how_to_read.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">📝 Reading Papers</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/midterm/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">📝 Midterm</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/final/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">🎧 Final Podcast</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">🗓️ Weeks</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../../../2026/weeks/week01/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Week 1 - Intro: 9/7/2026</span></a>
+            <button type="button" class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#" aria-expanded="false" aria-label="Toggle section: Week 1 - Intro: 9/7/2026">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/weeks/week01/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">👨‍🏫 Lecture Material</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../../../2026/weeks/life_in_the_ocean/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Week 2 - Life in the Sea: 9/14/2026</span></a>
+            <button type="button" class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#" aria-expanded="false" aria-label="Toggle section: Week 2 - Life in the Sea: 9/14/2026">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/weeks/life_in_the_ocean/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">👨‍🏫 Lecture Material</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/weeks/life_in_the_ocean/lab.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">🌊 Lab</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../../../2026/weeks/marine_biogeography/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Week 3 - Marine Biogeography: 9/21/2026</span></a>
+            <button type="button" class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#" aria-expanded="false" aria-label="Toggle section: Week 3 - Marine Biogeography: 9/21/2026">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/weeks/marine_biogeography/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">👨‍🏫 Lecture Material</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/labs/dock_lab/in_class_lab.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">🌊 Lab</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../../../2026/weeks/rocky_intertidal/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Week 4 - The Rocky Intertidal: 9/28/2026</span></a>
+            <button type="button" class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#" aria-expanded="false" aria-label="Toggle section: Week 4 - The Rocky Intertidal: 9/28/2026">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/weeks/rocky_intertidal/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">👨‍🏫 Lecture Material</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/labs/rocky_intertidal_lab/lab.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">🌊 Lab</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../../../2026/weeks/kelp_forests/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Week 5 - Kelp Forests: 10/5/2026</span></a>
+            <button type="button" class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#" aria-expanded="false" aria-label="Toggle section: Week 5 - Kelp Forests: 10/5/2026">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/weeks/kelp_forests/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">👨‍🏫 Lecture Material</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../../../2026/weeks/historical_ecology/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Week 6 - Historical Ecology: 10/12/2026</span></a>
+            <button type="button" class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#" aria-expanded="false" aria-label="Toggle section: Week 6 - Historical Ecology: 10/12/2026">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/weeks/historical_ecology/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">👨‍🏫 Lecture Material</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/labs/lsw_crabs/lab.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Living Seawall Crab Lab</span></a>
+  </div>
+</li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../../../2026/weeks/coral_reefs/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Week 7 - Coral Reefs: 10/19/2026</span></a>
+            <button type="button" class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#" aria-expanded="false" aria-label="Toggle section: Week 7 - Coral Reefs: 10/19/2026">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/weeks/coral_reefs/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">👨‍🏫 Lecture Material</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../../../2026/weeks/salt_marsh/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Week 8 - Salt Marshes: 10/26/2026</span></a>
+            <button type="button" class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#" aria-expanded="false" aria-label="Toggle section: Week 8 - Salt Marshes: 10/26/2026">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/weeks/salt_marsh/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">👨‍🏫 Lecture Material</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/labs/marsh/lab.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">🌊 Lab</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../../../2026/midterm/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Week 9 - Midterm: 11/2/2026</span></a>
+            <button type="button" class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#" aria-expanded="false" aria-label="Toggle section: Week 9 - Midterm: 11/2/2026">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/midterm/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">The midterm</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/labs/project/final_lab_project.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Week 9 🌊 Lab Final Project Planning</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/final/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Week 10 🎧 Final Podcast Planning</span></a>
+  </div>
+</li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../../../2026/weeks/open_ocean/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Week 11 - Open Ocean &amp; Deep Sea: 11/16/2026</span></a>
+            <button type="button" class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#" aria-expanded="false" aria-label="Toggle section: Week 11 - Open Ocean &amp; Deep Sea: 11/16/2026">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/weeks/open_ocean/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">👨‍🏫 Lecture Material</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../../../2026/weeks/urban_ecology/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Week 12 - Marine Urban Ecology: 11/21/2026</span></a>
+            <button type="button" class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#" aria-expanded="false" aria-label="Toggle section: Week 12 - Marine Urban Ecology: 11/21/2026">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/weeks/urban_ecology/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">👨‍🏫 Lecture Material</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../../../2026/weeks/fish_and_fisheries/page.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Week 13 - Fisheries Ecology: 11/30/2026</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#" aria-expanded="true" aria-label="Toggle section: Week 13 - Fisheries Ecology: 11/30/2026">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="" class="collapse list-unstyled sidebar-section depth2 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/weeks/fish_and_fisheries/page.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">👨‍🏫 Lecture Material</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../../../2026/weeks/climate_change/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Week 14 - Climate Change: 12/7/2026</span></a>
+            <button type="button" class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#" aria-expanded="false" aria-label="Toggle section: Week 14 - Climate Change: 12/7/2026">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="" class="collapse list-unstyled sidebar-section depth2 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../2026/weeks/climate_change/page.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">👨‍🏫 Lecture Material</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#tides-for-this-week" id="toc-tides-for-this-week" class="nav-link active" data-scroll-target="#tides-for-this-week">🌊 🦀 Tides for this week</a></li>
+  <li><a href="#lecture-slides" id="toc-lecture-slides" class="nav-link" data-scroll-target="#lecture-slides">👨‍🏫 Lecture Slides</a></li>
+  <li><a href="#coursework" id="toc-coursework" class="nav-link" data-scroll-target="#coursework">✍️ Coursework</a></li>
+  <li><a href="#would-you-like-to-know-more" id="toc-would-you-like-to-know-more" class="nav-link" data-scroll-target="#would-you-like-to-know-more">🧠🐛❓ Would you like to know more?</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">📚 References</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../../2026/weeks/week01/page.html">🗓️ Weeks</a></li><li class="breadcrumb-item"><a href="../../../2026/weeks/fish_and_fisheries/page.html">Week 13 - Fisheries Ecology: 11/30/2026</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">🗓️ Week 13 - Fisheries Ecology</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="tides-for-this-week" class="level2">
+<h2 class="anchored" data-anchor-id="tides-for-this-week">🌊 🦀 Tides for this week</h2>
+<div class="cell">
+<div class="cell-output-display">
+<div class="plotly html-widget html-fill-item" id="htmlwidget-b0341d276cc77918ad2d" style="width:100%;height:464px;"></div>
+<script type="application/json" data-for="htmlwidget-b0341d276cc77918ad2d">{"x":{"data":[{"x":[1796014800,1796015700,1796016600,1796017500,1796018400,1796019300,1796020200,1796021100,1796022000,1796022900,1796023800,1796024700,1796025600,1796026500,1796027400,1796028300,1796029200,1796030100,1796031000,1796031900,1796032800,1796033700,1796034600,1796035500,1796036400,1796037300,1796038200,1796039100,1796040000,1796040900,1796041800,1796042700,1796043600,1796044500,1796045400,1796046300,1796047200,1796048100,1796049000,1796049900,1796050800,1796051700,1796052600,1796053500,1796054400,1796055300,1796056200,1796057100,1796058000,1796058900,1796059800,1796060700,1796061600,1796062500,1796063400,1796064300,1796065200,1796066100,1796067000,1796067900,1796068800,1796069700,1796070600,1796071500,1796072400,1796073300,1796074200,1796075100,1796076000,1796076900,1796077800,1796078700,1796079600,1796080500,1796081400,1796082300,1796083200,1796084100,1796085000,1796085900,1796086800,1796087700,1796088600,1796089500,1796090400,1796091300,1796092200,1796093100,1796094000,1796094900,1796095800,1796096700,1796097600,1796098500,1796099400,1796100300,1796101200,1796102100,1796103000,1796103900,1796104800,1796105700,1796106600,1796107500,1796108400,1796109300,1796110200,1796111100,1796112000,1796112900,1796113800,1796114700,1796115600,1796116500,1796117400,1796118300,1796119200,1796120100,1796121000,1796121900,1796122800,1796123700,1796124600,1796125500,1796126400,1796127300,1796128200,1796129100,1796130000,1796130900,1796131800,1796132700,1796133600,1796134500,1796135400,1796136300,1796137200,1796138100,1796139000,1796139900,1796140800,1796141700,1796142600,1796143500,1796144400,1796145300,1796146200,1796147100,1796148000,1796148900,1796149800,1796150700,1796151600,1796152500,1796153400,1796154300,1796155200,1796156100,1796157000,1796157900,1796158800,1796159700,1796160600,1796161500,1796162400,1796163300,1796164200,1796165100,1796166000,1796166900,1796167800,1796168700,1796169600,1796170500,1796171400,1796172300,1796173200,1796174100,1796175000,1796175900,1796176800,1796177700,1796178600,1796179500,1796180400,1796181300,1796182200,1796183100,1796184000,1796184900,1796185800,1796186700,1796187600,1796188500,1796189400,1796190300,1796191200,1796192100,1796193000,1796193900,1796194800,1796195700,1796196600,1796197500,1796198400,1796199300,1796200200,1796201100,1796202000,1796202900,1796203800,1796204700,1796205600,1796206500,1796207400,1796208300,1796209200,1796210100,1796211000,1796211900,1796212800,1796213700,1796214600,1796215500,1796216400,1796217300,1796218200,1796219100,1796220000,1796220900,1796221800,1796222700,1796223600,1796224500,1796225400,1796226300,1796227200,1796228100,1796229000,1796229900,1796230800,1796231700,1796232600,1796233500,1796234400,1796235300,1796236200,1796237100,1796238000,1796238900,1796239800,1796240700,1796241600,1796242500,1796243400,1796244300,1796245200,1796246100,1796247000,1796247900,1796248800,1796249700,1796250600,1796251500,1796252400,1796253300,1796254200,1796255100,1796256000,1796256900,1796257800,1796258700,1796259600,1796260500,1796261400,1796262300,1796263200,1796264100,1796265000,1796265900,1796266800,1796267700,1796268600,1796269500,1796270400,1796271300,1796272200,1796273100,1796274000,1796274900,1796275800,1796276700,1796277600,1796278500,1796279400,1796280300,1796281200,1796282100,1796283000,1796283900,1796284800,1796285700,1796286600,1796287500,1796288400,1796289300,1796290200,1796291100,1796292000,1796292900,1796293800,1796294700,1796295600,1796296500,1796297400,1796298300,1796299200,1796300100,1796301000,1796301900,1796302800,1796303700,1796304600,1796305500,1796306400,1796307300,1796308200,1796309100,1796310000,1796310900,1796311800,1796312700,1796313600,1796314500,1796315400,1796316300,1796317200,1796318100,1796319000,1796319900,1796320800,1796321700,1796322600,1796323500,1796324400,1796325300,1796326200,1796327100,1796328000,1796328900,1796329800,1796330700,1796331600,1796332500,1796333400,1796334300,1796335200,1796336100,1796337000,1796337900,1796338800,1796339700,1796340600,1796341500,1796342400,1796343300,1796344200,1796345100,1796346000,1796346900,1796347800,1796348700,1796349600,1796350500,1796351400,1796352300,1796353200,1796354100,1796355000,1796355900,1796356800,1796357700,1796358600,1796359500,1796360400,1796361300,1796362200,1796363100,1796364000,1796364900,1796365800,1796366700,1796367600,1796368500,1796369400,1796370300,1796371200,1796372100,1796373000,1796373900,1796374800,1796375700,1796376600,1796377500,1796378400,1796379300,1796380200,1796381100,1796382000,1796382900,1796383800,1796384700,1796385600,1796386500,1796387400,1796388300,1796389200,1796390100,1796391000,1796391900,1796392800,1796393700,1796394600,1796395500,1796396400,1796397300,1796398200,1796399100,1796400000,1796400900,1796401800,1796402700,1796403600,1796404500,1796405400,1796406300,1796407200,1796408100,1796409000,1796409900,1796410800,1796411700,1796412600,1796413500,1796414400,1796415300,1796416200,1796417100,1796418000,1796418900,1796419800,1796420700,1796421600,1796422500,1796423400,1796424300,1796425200,1796426100,1796427000,1796427900,1796428800,1796429700,1796430600,1796431500,1796432400,1796433300,1796434200,1796435100,1796436000,1796436900,1796437800,1796438700,1796439600,1796440500,1796441400,1796442300,1796443200,1796444100,1796445000,1796445900,1796446800,1796447700,1796448600,1796449500,1796450400,1796451300,1796452200,1796453100,1796454000,1796454900,1796455800,1796456700,1796457600,1796458500,1796459400,1796460300,1796461200,1796462100,1796463000,1796463900,1796464800,1796465700,1796466600,1796467500,1796468400,1796469300,1796470200,1796471100,1796472000,1796472900,1796473800,1796474700,1796475600,1796476500,1796477400,1796478300,1796479200,1796480100,1796481000,1796481900,1796482800,1796483700,1796484600,1796485500,1796486400,1796487300,1796488200,1796489100,1796490000,1796490900,1796491800,1796492700,1796493600,1796494500,1796495400,1796496300,1796497200,1796498100,1796499000,1796499900,1796500800,1796501700,1796502600,1796503500,1796504400,1796505300,1796506200,1796507100,1796508000,1796508900,1796509800,1796510700,1796511600,1796512500,1796513400,1796514300,1796515200,1796516100,1796517000,1796517900,1796518800,1796519700,1796520600,1796521500,1796522400,1796523300,1796524200,1796525100,1796526000,1796526900,1796527800,1796528700,1796529600,1796530500,1796531400,1796532300],"y":[3.8556677438284215,4.4431548049441858,5.0415447268978344,5.642814583532914,6.2369444977586923,6.8124173374739936,7.3570185925659199,7.8587758700106241,8.3068629300434313,8.6923167493348643,9.0084694249106469,9.251065250071802,9.4180999870791418,9.5094690147673528,9.526533816295899,9.4717098356101008,9.3481482849555455,9.1595409851291461,8.9100342330034561,8.604207249979325,8.2470606927294519,7.8439722659552933,7.4006043306905438,6.9227823080254254,6.4163905238253536,5.8873435029061216,5.3416799851625933,4.78579510868318,4.2267809224920567,3.6727990740096113,3.1333761224242331,2.619503144678982,2.1434431559255755,1.718200696677971,1.3566782714962511,1.0706187938733567,0.86949407271178392,0.75953088268957203,0.74305847163716976,0.8183133298746369,0.97975691665346576,1.218865873584148,1.5252624636519567,1.8879856879207657,2.2966759344258394,2.7424647454361959,3.2184227955405418,3.719510410541071,4.2420763097671266,4.7830399783019866,5.3389522259243209,5.9051451707758638,6.4751548273108499,7.0405343491941617,7.5910893946024558,8.1154788177430319,8.602053216948125,9.0397651524557219,9.4189844396831344,9.7320870667584902,9.9737462132408066,10.140922770821598,10.232613940629317,10.249458321859509,10.193307142149706,10.066854382476244,9.873381137903003,9.6166239990014564,9.3007371218367307,8.9302940578216337,8.5102739863000174,8.0459965649649625,7.5430027104466486,7.0069136980378648,6.4433257679494309,5.8578025465766235,5.2560093111189765,4.6439946882346073,4.028576386676705,3.4177415999847529,2.8209437654311933,2.2491759887390441,1.7147316740476586,1.2306207278281278,0.80968359303748016,0.46351872587475446,0.20139419743996403,0.029336325173326881,-0.050430007241178944,-0.039571892306716129,0.056762142306953721,0.23078956358991973,0.47322790706235029,0.77450834427237503,1.1258467662404035,1.5199813920133549,1.9514562872527605,2.4164247588029251,2.9120448773946168,3.4356202315462889,3.9836854499516861,4.5512390178931534,5.1312862798358454,5.7147835243160054,6.2909867807255822,6.8481262121833222,7.374266608785855,7.8581883201004237,8.2901343798570188,8.6623130702852187,8.9691081455123118,9.2070150815681302,9.374375205018378,9.4710088604884035,9.4978493368905852,9.456654200187403,9.3498295342272613,9.1803585031462234,8.9517916288293531,8.6682415675499431,8.3343331841277024,7.9550866971246537,7.5357482165618794,7.0816157290259003,6.5979276819458352,6.0898779710375281,5.5627939437616538,5.0224686902379219,4.4755869371719799,3.9301397719811919,3.3957008175588759,2.8834443435517274,2.4058257997057697,1.9759108072795342,1.6064160909231395,1.3085974813583736,1.091168427522335,0.95944436543503453,0.91487861762459077,0.95508852829870539,1.0743793825834249,1.2646774514486705,1.5167031204509989,1.8211683095424931,2.1697798611141272,2.555873114392988,2.9745783447392333,3.4225200356936374,3.8971439470882681,4.395839312287956,4.9150583024914738,5.4496258804115847,5.9923839829146788,6.534237081593675,7.064579707405807,7.5720099344633223,8.0451823081771341,8.4736386270551645,8.8484759801036716,9.1627607205058723,9.4116607395107685,9.5923302166307387,9.7036264230557805,9.7457578507759557,9.7199549174434914,9.628224110791427,9.4732045870824475,9.2581061673530538,8.9866812480518146,8.6631776058399232,8.2922351437041577,7.8787213874289934,7.4275372052226869,6.9434532176333992,6.4310479709919548,5.8948054803737167,5.3393934211373324,4.7700921905661771,4.1932924378336809,3.6169393411831297,3.0507885269821902,2.5063579322766909,1.9965109934713601,1.5346799741466708,1.1338183451517634,0.80523941381957131,0.55753797969670538,0.39579157770240481,0.32119548977898554,0.3312084450332658,0.42018934617204096,0.58040991414483467,0.80325457064444805,1.0803834298174437,1.4046449257885454,1.7705791794793786,2.1744398222601022,2.6137617677024076,3.0865938015859324,3.5905785165323074,4.1220852807887889,4.6755811346031493,5.243366129189174,5.8157181235387521,6.3814063875763667,6.9284624428568682,7.4450549177813139,7.9203097524846147,8.3449460130170081,8.7116511538697683,9.0151830230878485,9.2522432911099184,9.4212052054885067,9.5217904800354578,9.5547759671888333,9.5217776587790492,9.4251192111565363,9.2677574481101299,9.0532185461803749,8.78550092193586,8.468922640044557,8.1079247453537011,7.7068757146943998,7.2699441195261789,6.8011075077213299,6.3043421914525108,5.7839948866672062,5.245283236177575,4.6948223914959435,4.1410435939451862,3.5943690612088179,3.0670396644691795,2.5725537422673583,2.1247549523291238,1.73668698153042,1.419394516415408,1.1808775474882309,1.0253913044113474,0.95322775460132525,0.96102706967140128,1.0425666596626331,1.1898827158662086,1.3945148029713592,1.6486420860590612,1.9459052284299954,2.2817754019226211,2.6534265680489675,3.0591687105327168,3.4975863294193696,3.9665802455620423,4.4625212912582439,4.9796912703591598,5.5101187902601758,6.043831570264083,6.569462221338223,7.0750794868726761,7.5490842332309596,7.9810136117427826,8.362133541074483,8.6857575064893862,8.9472931433382996,9.1440716834348184,9.2750474532875966,9.3404600889691114,9.341533219332014,9.2802486114515403,9.1591963222523383,8.9814714747367024,8.7505757163454732,8.4702892673582344,8.1445042215271926,7.7770424483209171,7.3715102674336324,6.9312558650371949,6.4594870422294912,5.9595755025258645,5.4355256375360783,4.8925324870027973,4.3375098429090437,3.779448910706642,3.2294793153661967,2.7005488363383447,2.2067089766433972,1.7620760420477151,1.37961346736107,1.0699325067477805,0.8403215448037703,0.69418372856800814,0.63099267944367998,0.64678018149004435,0.73506776365802196,0.88806776519994834,1.0979275909440258,1.3577849249919445,1.6624431913450277,2.0085566543583702,2.3943159653620749,2.8187259199826098,3.2806463584561807,3.7778083823062985,4.3060139441410321,4.8586801127581536,5.4268118704688186,5.9993973178081204,6.5641366409458799,7.1083583468156109,7.6199537039924863,8.0881749737115705,8.5041881844881324,8.8613337057324149,9.1551116076816754,9.3829588466713663,9.5439115623044568,9.6382450721568986,9.6671606342862404,9.632551525323036,9.5368439108511538,9.3828818728481949,9.173818153770581,8.9129839005861324,8.6037368323784058,8.249317949845274,7.8527704842543473,7.4169812607880692,6.9448888148337762,6.4398658373939988,5.9062338588846846,5.3498183397617805,4.7784169079907182,4.2020444499268343,3.6328424338257084,3.0845946221560232,2.5718674929887282,2.108875284065884,1.7082379570500379,1.3798386507278624,1.1299843852376403,0.96102780627569118,0.87152632163135146,0.85691417824284499,0.91056391367164957,1.0250375147723092,1.1932912568310652,1.4096098327405917,1.6701028258784205,1.972687623911745,2.3165880120881992,2.7014745224529992,3.1264408848797309,3.5890369917506857,4.0845585607268493,4.6057332877336981,5.1428573882269193,5.6843446272535854,6.2175721456100774,6.7298592863187654,7.209405304038901,7.6460383520950845,8.0316822567625756,8.360514489489578,8.6288519335199911,8.8348464328414629,8.9780913316135109,9.0592322602320863,9.0796463780145658,9.0412151888610541,8.9461796080494729,8.7970429288246432,8.5964835862912334,8.3472546367863014,8.0520741077789104,7.713539258673304,7.3341169270499531,6.9162627384414375,6.4627006440109351,5.9768543447993245,5.4633731644140049,4.9286502262382665,4.3812041430328783,3.8317971885383528,3.2931969293978463,2.779550316619698,2.3054174273644432,1.884589413096535,1.5288734958971395,1.2470519694580404,1.0442040295194963,0.92152013226241125,0.87664918851313844,0.90451733869619333,0.99846483923488549,1.1514848253194037,1.3573284476483207,1.6112698070882574,1.9103953898886565,2.253381197089305,2.6398254087653577,3.0692929931308113,3.5402827361591576,4.049336179403439,4.590471446973571,5.1550523975005724,5.7321119598516148,6.3090583503607061,6.8726232582049329,7.4098755582021303,7.9091277824585333,8.3606014243355133,8.7567794535308039,9.0924440311660781,9.3644578553273981,9.5713860467019476,9.7130657611148941,9.7902141835799732,9.8041303256940306,9.7565043391581021,9.6493126607532727,9.4847580271804528,9.2652144749959238,8.993156548155282,8.6710810650471917,8.3014577173602895,7.8867604055827503,7.4296269916137421,6.9331694301118851,6.4014141210259181,5.8398045560570484,5.2556586068863975,4.6584540986195027,4.0598272168725789,3.4732103203347271,2.9131023350487131,2.3940425924150204,1.9294302199712661,1.5303785859013275,1.2048048325335599,0.95692304488936619,0.78724041292139812,0.69306209551059916,0.66941178382256661,0.71019246444830386,0.80936388556887906,0.96191076742846393,1.1644200063404004,1.4151668496694874,1.7137118259980728,2.060110280927669,2.4539134194641483,2.8931778341122247,3.3736924766578102,3.8885810513708559,4.4283563288098602,4.9814096124469414,5.5348340579961155,6.0754223613776199,6.5906583057219867,7.0695396428796702,7.503119707642302,7.884723176134754,8.2098605316263367,8.4759202754791563,8.6817467921642333,8.8272113598711819,8.9128580678697986,8.9396654458487035,8.9089215809871156,8.822177902382764,8.6812331286785742,8.4881063819588789,8.2449828364732234,7.9541469818714603,7.6179458100622135,7.238836355519612,6.8195628082046937,6.3634780721754005,5.8749800327519885,5.3599858574359622,4.8263323030475931,4.2839783447282977,3.7449053066166118,3.2226583518245477,2.7315430617194369,2.2855670400394681,1.8972812737593305,1.576713013558831,1.330580355600133,1.1619361220682534,1.0703121089778305,1.0523395431770086,1.1027278276220227,1.2154118881229303,1.3846448250431684,1.6058250904319558,1.8759038772329164,2.1933068783820873,2.5574059931500397,2.9676690657444973,3.4226796269967186,3.919240744513615,4.4517537943984369,5.0120006769348793,5.5893715509195809,6.1714892057339474,6.7451055577685013,7.297100923906692,7.8154104401968212,8.2897328496173159,8.7119351024464962,9.0761364012871582,9.3785204513842242,9.6169702768231762,9.7906374955674682,9.8995465355592902,9.9443004309259972,9.9259103098851806,9.845729051740669,9.7054425090381038,9.5070658055789234,9.25290750951973,8.9454944698478176,8.5874838609694759,8.1816143316922858,7.7307552631423446,7.2380974589105724,6.7074923980821071,6.1438992468917917,5.5538522602986493,4.9458300349838353,4.3304034008918819,3.7200655042774513,3.1287028730836295,2.5707393155481797,2.0600592871379808,1.6088760584454287,1.2267374480416477,0.91984937981093995,0.69084535504029942,0.53904764345077627,0.4611705195344139,0.45232777367326549,0.50714553483381308,0.62076107588633822,0.78951374339233715,1.0112002899256312,1.2848594357557728,1.6101493312027659,1.9864653340299125,2.4119963463419305,2.8829256459969619,3.3929462552293863,3.933190651153359,4.49258660740841,5.0585650646133899,5.6179807166363513,6.1580744682371051,6.6673137307073951,7.1359873107938983,7.5564945009348961,7.9233366728620709,8.2328778203128614,8.4829755315461526,8.6725899410546727,8.8014572167519205,8.8698747906007966,8.878600678590578,8.8288321955078004,8.7222103403507276,8.5607994663555491,8.3470150416537621,8.0835068287733627,7.7730386438577384,7.4184269682793573,7.0226005463599819,6.5888192823284086,6.1210478739378997,5.6244284130470898],"text":["tide_time: 2026-11-30 00:00:00<br />tide_level_ft:  3.85566774","tide_time: 2026-11-30 00:15:00<br />tide_level_ft:  4.44315480","tide_time: 2026-11-30 00:30:00<br />tide_level_ft:  5.04154473","tide_time: 2026-11-30 00:45:00<br />tide_level_ft:  5.64281458","tide_time: 2026-11-30 01:00:00<br />tide_level_ft:  6.23694450","tide_time: 2026-11-30 01:15:00<br />tide_level_ft:  6.81241734","tide_time: 2026-11-30 01:30:00<br />tide_level_ft:  7.35701859","tide_time: 2026-11-30 01:45:00<br />tide_level_ft:  7.85877587","tide_time: 2026-11-30 02:00:00<br />tide_level_ft:  8.30686293","tide_time: 2026-11-30 02:15:00<br />tide_level_ft:  8.69231675","tide_time: 2026-11-30 02:30:00<br />tide_level_ft:  9.00846942","tide_time: 2026-11-30 02:45:00<br />tide_level_ft:  9.25106525","tide_time: 2026-11-30 03:00:00<br />tide_level_ft:  9.41809999","tide_time: 2026-11-30 03:15:00<br />tide_level_ft:  9.50946901","tide_time: 2026-11-30 03:30:00<br />tide_level_ft:  9.52653382","tide_time: 2026-11-30 03:45:00<br />tide_level_ft:  9.47170984","tide_time: 2026-11-30 04:00:00<br />tide_level_ft:  9.34814828","tide_time: 2026-11-30 04:15:00<br />tide_level_ft:  9.15954099","tide_time: 2026-11-30 04:30:00<br />tide_level_ft:  8.91003423","tide_time: 2026-11-30 04:45:00<br />tide_level_ft:  8.60420725","tide_time: 2026-11-30 05:00:00<br />tide_level_ft:  8.24706069","tide_time: 2026-11-30 05:15:00<br />tide_level_ft:  7.84397227","tide_time: 2026-11-30 05:30:00<br />tide_level_ft:  7.40060433","tide_time: 2026-11-30 05:45:00<br />tide_level_ft:  6.92278231","tide_time: 2026-11-30 06:00:00<br />tide_level_ft:  6.41639052","tide_time: 2026-11-30 06:15:00<br />tide_level_ft:  5.88734350","tide_time: 2026-11-30 06:30:00<br />tide_level_ft:  5.34167999","tide_time: 2026-11-30 06:45:00<br />tide_level_ft:  4.78579511","tide_time: 2026-11-30 07:00:00<br />tide_level_ft:  4.22678092","tide_time: 2026-11-30 07:15:00<br />tide_level_ft:  3.67279907","tide_time: 2026-11-30 07:30:00<br />tide_level_ft:  3.13337612","tide_time: 2026-11-30 07:45:00<br />tide_level_ft:  2.61950314","tide_time: 2026-11-30 08:00:00<br />tide_level_ft:  2.14344316","tide_time: 2026-11-30 08:15:00<br />tide_level_ft:  1.71820070","tide_time: 2026-11-30 08:30:00<br />tide_level_ft:  1.35667827","tide_time: 2026-11-30 08:45:00<br />tide_level_ft:  1.07061879","tide_time: 2026-11-30 09:00:00<br />tide_level_ft:  0.86949407","tide_time: 2026-11-30 09:15:00<br />tide_level_ft:  0.75953088","tide_time: 2026-11-30 09:30:00<br />tide_level_ft:  0.74305847","tide_time: 2026-11-30 09:45:00<br />tide_level_ft:  0.81831333","tide_time: 2026-11-30 10:00:00<br />tide_level_ft:  0.97975692","tide_time: 2026-11-30 10:15:00<br />tide_level_ft:  1.21886587","tide_time: 2026-11-30 10:30:00<br />tide_level_ft:  1.52526246","tide_time: 2026-11-30 10:45:00<br />tide_level_ft:  1.88798569","tide_time: 2026-11-30 11:00:00<br />tide_level_ft:  2.29667593","tide_time: 2026-11-30 11:15:00<br />tide_level_ft:  2.74246475","tide_time: 2026-11-30 11:30:00<br />tide_level_ft:  3.21842280","tide_time: 2026-11-30 11:45:00<br />tide_level_ft:  3.71951041","tide_time: 2026-11-30 12:00:00<br />tide_level_ft:  4.24207631","tide_time: 2026-11-30 12:15:00<br />tide_level_ft:  4.78303998","tide_time: 2026-11-30 12:30:00<br />tide_level_ft:  5.33895223","tide_time: 2026-11-30 12:45:00<br />tide_level_ft:  5.90514517","tide_time: 2026-11-30 13:00:00<br />tide_level_ft:  6.47515483","tide_time: 2026-11-30 13:15:00<br />tide_level_ft:  7.04053435","tide_time: 2026-11-30 13:30:00<br />tide_level_ft:  7.59108939","tide_time: 2026-11-30 13:45:00<br />tide_level_ft:  8.11547882","tide_time: 2026-11-30 14:00:00<br />tide_level_ft:  8.60205322","tide_time: 2026-11-30 14:15:00<br />tide_level_ft:  9.03976515","tide_time: 2026-11-30 14:30:00<br />tide_level_ft:  9.41898444","tide_time: 2026-11-30 14:45:00<br />tide_level_ft:  9.73208707","tide_time: 2026-11-30 15:00:00<br />tide_level_ft:  9.97374621","tide_time: 2026-11-30 15:15:00<br />tide_level_ft: 10.14092277","tide_time: 2026-11-30 15:30:00<br />tide_level_ft: 10.23261394","tide_time: 2026-11-30 15:45:00<br />tide_level_ft: 10.24945832","tide_time: 2026-11-30 16:00:00<br />tide_level_ft: 10.19330714","tide_time: 2026-11-30 16:15:00<br />tide_level_ft: 10.06685438","tide_time: 2026-11-30 16:30:00<br />tide_level_ft:  9.87338114","tide_time: 2026-11-30 16:45:00<br />tide_level_ft:  9.61662400","tide_time: 2026-11-30 17:00:00<br />tide_level_ft:  9.30073712","tide_time: 2026-11-30 17:15:00<br />tide_level_ft:  8.93029406","tide_time: 2026-11-30 17:30:00<br />tide_level_ft:  8.51027399","tide_time: 2026-11-30 17:45:00<br />tide_level_ft:  8.04599656","tide_time: 2026-11-30 18:00:00<br />tide_level_ft:  7.54300271","tide_time: 2026-11-30 18:15:00<br />tide_level_ft:  7.00691370","tide_time: 2026-11-30 18:30:00<br />tide_level_ft:  6.44332577","tide_time: 2026-11-30 18:45:00<br />tide_level_ft:  5.85780255","tide_time: 2026-11-30 19:00:00<br />tide_level_ft:  5.25600931","tide_time: 2026-11-30 19:15:00<br />tide_level_ft:  4.64399469","tide_time: 2026-11-30 19:30:00<br />tide_level_ft:  4.02857639","tide_time: 2026-11-30 19:45:00<br />tide_level_ft:  3.41774160","tide_time: 2026-11-30 20:00:00<br />tide_level_ft:  2.82094377","tide_time: 2026-11-30 20:15:00<br />tide_level_ft:  2.24917599","tide_time: 2026-11-30 20:30:00<br />tide_level_ft:  1.71473167","tide_time: 2026-11-30 20:45:00<br />tide_level_ft:  1.23062073","tide_time: 2026-11-30 21:00:00<br />tide_level_ft:  0.80968359","tide_time: 2026-11-30 21:15:00<br />tide_level_ft:  0.46351873","tide_time: 2026-11-30 21:30:00<br />tide_level_ft:  0.20139420","tide_time: 2026-11-30 21:45:00<br />tide_level_ft:  0.02933633","tide_time: 2026-11-30 22:00:00<br />tide_level_ft: -0.05043001","tide_time: 2026-11-30 22:15:00<br />tide_level_ft: -0.03957189","tide_time: 2026-11-30 22:30:00<br />tide_level_ft:  0.05676214","tide_time: 2026-11-30 22:45:00<br />tide_level_ft:  0.23078956","tide_time: 2026-11-30 23:00:00<br />tide_level_ft:  0.47322791","tide_time: 2026-11-30 23:15:00<br />tide_level_ft:  0.77450834","tide_time: 2026-11-30 23:30:00<br />tide_level_ft:  1.12584677","tide_time: 2026-11-30 23:45:00<br />tide_level_ft:  1.51998139","tide_time: 2026-12-01 00:00:00<br />tide_level_ft:  1.95145629","tide_time: 2026-12-01 00:15:00<br />tide_level_ft:  2.41642476","tide_time: 2026-12-01 00:30:00<br />tide_level_ft:  2.91204488","tide_time: 2026-12-01 00:45:00<br />tide_level_ft:  3.43562023","tide_time: 2026-12-01 01:00:00<br />tide_level_ft:  3.98368545","tide_time: 2026-12-01 01:15:00<br />tide_level_ft:  4.55123902","tide_time: 2026-12-01 01:30:00<br />tide_level_ft:  5.13128628","tide_time: 2026-12-01 01:45:00<br />tide_level_ft:  5.71478352","tide_time: 2026-12-01 02:00:00<br />tide_level_ft:  6.29098678","tide_time: 2026-12-01 02:15:00<br />tide_level_ft:  6.84812621","tide_time: 2026-12-01 02:30:00<br />tide_level_ft:  7.37426661","tide_time: 2026-12-01 02:45:00<br />tide_level_ft:  7.85818832","tide_time: 2026-12-01 03:00:00<br />tide_level_ft:  8.29013438","tide_time: 2026-12-01 03:15:00<br />tide_level_ft:  8.66231307","tide_time: 2026-12-01 03:30:00<br />tide_level_ft:  8.96910815","tide_time: 2026-12-01 03:45:00<br />tide_level_ft:  9.20701508","tide_time: 2026-12-01 04:00:00<br />tide_level_ft:  9.37437521","tide_time: 2026-12-01 04:15:00<br />tide_level_ft:  9.47100886","tide_time: 2026-12-01 04:30:00<br />tide_level_ft:  9.49784934","tide_time: 2026-12-01 04:45:00<br />tide_level_ft:  9.45665420","tide_time: 2026-12-01 05:00:00<br />tide_level_ft:  9.34982953","tide_time: 2026-12-01 05:15:00<br />tide_level_ft:  9.18035850","tide_time: 2026-12-01 05:30:00<br />tide_level_ft:  8.95179163","tide_time: 2026-12-01 05:45:00<br />tide_level_ft:  8.66824157","tide_time: 2026-12-01 06:00:00<br />tide_level_ft:  8.33433318","tide_time: 2026-12-01 06:15:00<br />tide_level_ft:  7.95508670","tide_time: 2026-12-01 06:30:00<br />tide_level_ft:  7.53574822","tide_time: 2026-12-01 06:45:00<br />tide_level_ft:  7.08161573","tide_time: 2026-12-01 07:00:00<br />tide_level_ft:  6.59792768","tide_time: 2026-12-01 07:15:00<br />tide_level_ft:  6.08987797","tide_time: 2026-12-01 07:30:00<br />tide_level_ft:  5.56279394","tide_time: 2026-12-01 07:45:00<br />tide_level_ft:  5.02246869","tide_time: 2026-12-01 08:00:00<br />tide_level_ft:  4.47558694","tide_time: 2026-12-01 08:15:00<br />tide_level_ft:  3.93013977","tide_time: 2026-12-01 08:30:00<br />tide_level_ft:  3.39570082","tide_time: 2026-12-01 08:45:00<br />tide_level_ft:  2.88344434","tide_time: 2026-12-01 09:00:00<br />tide_level_ft:  2.40582580","tide_time: 2026-12-01 09:15:00<br />tide_level_ft:  1.97591081","tide_time: 2026-12-01 09:30:00<br />tide_level_ft:  1.60641609","tide_time: 2026-12-01 09:45:00<br />tide_level_ft:  1.30859748","tide_time: 2026-12-01 10:00:00<br />tide_level_ft:  1.09116843","tide_time: 2026-12-01 10:15:00<br />tide_level_ft:  0.95944437","tide_time: 2026-12-01 10:30:00<br />tide_level_ft:  0.91487862","tide_time: 2026-12-01 10:45:00<br />tide_level_ft:  0.95508853","tide_time: 2026-12-01 11:00:00<br />tide_level_ft:  1.07437938","tide_time: 2026-12-01 11:15:00<br />tide_level_ft:  1.26467745","tide_time: 2026-12-01 11:30:00<br />tide_level_ft:  1.51670312","tide_time: 2026-12-01 11:45:00<br />tide_level_ft:  1.82116831","tide_time: 2026-12-01 12:00:00<br />tide_level_ft:  2.16977986","tide_time: 2026-12-01 12:15:00<br />tide_level_ft:  2.55587311","tide_time: 2026-12-01 12:30:00<br />tide_level_ft:  2.97457834","tide_time: 2026-12-01 12:45:00<br />tide_level_ft:  3.42252004","tide_time: 2026-12-01 13:00:00<br />tide_level_ft:  3.89714395","tide_time: 2026-12-01 13:15:00<br />tide_level_ft:  4.39583931","tide_time: 2026-12-01 13:30:00<br />tide_level_ft:  4.91505830","tide_time: 2026-12-01 13:45:00<br />tide_level_ft:  5.44962588","tide_time: 2026-12-01 14:00:00<br />tide_level_ft:  5.99238398","tide_time: 2026-12-01 14:15:00<br />tide_level_ft:  6.53423708","tide_time: 2026-12-01 14:30:00<br />tide_level_ft:  7.06457971","tide_time: 2026-12-01 14:45:00<br />tide_level_ft:  7.57200993","tide_time: 2026-12-01 15:00:00<br />tide_level_ft:  8.04518231","tide_time: 2026-12-01 15:15:00<br />tide_level_ft:  8.47363863","tide_time: 2026-12-01 15:30:00<br />tide_level_ft:  8.84847598","tide_time: 2026-12-01 15:45:00<br />tide_level_ft:  9.16276072","tide_time: 2026-12-01 16:00:00<br />tide_level_ft:  9.41166074","tide_time: 2026-12-01 16:15:00<br />tide_level_ft:  9.59233022","tide_time: 2026-12-01 16:30:00<br />tide_level_ft:  9.70362642","tide_time: 2026-12-01 16:45:00<br />tide_level_ft:  9.74575785","tide_time: 2026-12-01 17:00:00<br />tide_level_ft:  9.71995492","tide_time: 2026-12-01 17:15:00<br />tide_level_ft:  9.62822411","tide_time: 2026-12-01 17:30:00<br />tide_level_ft:  9.47320459","tide_time: 2026-12-01 17:45:00<br />tide_level_ft:  9.25810617","tide_time: 2026-12-01 18:00:00<br />tide_level_ft:  8.98668125","tide_time: 2026-12-01 18:15:00<br />tide_level_ft:  8.66317761","tide_time: 2026-12-01 18:30:00<br />tide_level_ft:  8.29223514","tide_time: 2026-12-01 18:45:00<br />tide_level_ft:  7.87872139","tide_time: 2026-12-01 19:00:00<br />tide_level_ft:  7.42753721","tide_time: 2026-12-01 19:15:00<br />tide_level_ft:  6.94345322","tide_time: 2026-12-01 19:30:00<br />tide_level_ft:  6.43104797","tide_time: 2026-12-01 19:45:00<br />tide_level_ft:  5.89480548","tide_time: 2026-12-01 20:00:00<br />tide_level_ft:  5.33939342","tide_time: 2026-12-01 20:15:00<br />tide_level_ft:  4.77009219","tide_time: 2026-12-01 20:30:00<br />tide_level_ft:  4.19329244","tide_time: 2026-12-01 20:45:00<br />tide_level_ft:  3.61693934","tide_time: 2026-12-01 21:00:00<br />tide_level_ft:  3.05078853","tide_time: 2026-12-01 21:15:00<br />tide_level_ft:  2.50635793","tide_time: 2026-12-01 21:30:00<br />tide_level_ft:  1.99651099","tide_time: 2026-12-01 21:45:00<br />tide_level_ft:  1.53467997","tide_time: 2026-12-01 22:00:00<br />tide_level_ft:  1.13381835","tide_time: 2026-12-01 22:15:00<br />tide_level_ft:  0.80523941","tide_time: 2026-12-01 22:30:00<br />tide_level_ft:  0.55753798","tide_time: 2026-12-01 22:45:00<br />tide_level_ft:  0.39579158","tide_time: 2026-12-01 23:00:00<br />tide_level_ft:  0.32119549","tide_time: 2026-12-01 23:15:00<br />tide_level_ft:  0.33120845","tide_time: 2026-12-01 23:30:00<br />tide_level_ft:  0.42018935","tide_time: 2026-12-01 23:45:00<br />tide_level_ft:  0.58040991","tide_time: 2026-12-02 00:00:00<br />tide_level_ft:  0.80325457","tide_time: 2026-12-02 00:15:00<br />tide_level_ft:  1.08038343","tide_time: 2026-12-02 00:30:00<br />tide_level_ft:  1.40464493","tide_time: 2026-12-02 00:45:00<br />tide_level_ft:  1.77057918","tide_time: 2026-12-02 01:00:00<br />tide_level_ft:  2.17443982","tide_time: 2026-12-02 01:15:00<br />tide_level_ft:  2.61376177","tide_time: 2026-12-02 01:30:00<br />tide_level_ft:  3.08659380","tide_time: 2026-12-02 01:45:00<br />tide_level_ft:  3.59057852","tide_time: 2026-12-02 02:00:00<br />tide_level_ft:  4.12208528","tide_time: 2026-12-02 02:15:00<br />tide_level_ft:  4.67558113","tide_time: 2026-12-02 02:30:00<br />tide_level_ft:  5.24336613","tide_time: 2026-12-02 02:45:00<br />tide_level_ft:  5.81571812","tide_time: 2026-12-02 03:00:00<br />tide_level_ft:  6.38140639","tide_time: 2026-12-02 03:15:00<br />tide_level_ft:  6.92846244","tide_time: 2026-12-02 03:30:00<br />tide_level_ft:  7.44505492","tide_time: 2026-12-02 03:45:00<br />tide_level_ft:  7.92030975","tide_time: 2026-12-02 04:00:00<br />tide_level_ft:  8.34494601","tide_time: 2026-12-02 04:15:00<br />tide_level_ft:  8.71165115","tide_time: 2026-12-02 04:30:00<br />tide_level_ft:  9.01518302","tide_time: 2026-12-02 04:45:00<br />tide_level_ft:  9.25224329","tide_time: 2026-12-02 05:00:00<br />tide_level_ft:  9.42120521","tide_time: 2026-12-02 05:15:00<br />tide_level_ft:  9.52179048","tide_time: 2026-12-02 05:30:00<br />tide_level_ft:  9.55477597","tide_time: 2026-12-02 05:45:00<br />tide_level_ft:  9.52177766","tide_time: 2026-12-02 06:00:00<br />tide_level_ft:  9.42511921","tide_time: 2026-12-02 06:15:00<br />tide_level_ft:  9.26775745","tide_time: 2026-12-02 06:30:00<br />tide_level_ft:  9.05321855","tide_time: 2026-12-02 06:45:00<br />tide_level_ft:  8.78550092","tide_time: 2026-12-02 07:00:00<br />tide_level_ft:  8.46892264","tide_time: 2026-12-02 07:15:00<br />tide_level_ft:  8.10792475","tide_time: 2026-12-02 07:30:00<br />tide_level_ft:  7.70687571","tide_time: 2026-12-02 07:45:00<br />tide_level_ft:  7.26994412","tide_time: 2026-12-02 08:00:00<br />tide_level_ft:  6.80110751","tide_time: 2026-12-02 08:15:00<br />tide_level_ft:  6.30434219","tide_time: 2026-12-02 08:30:00<br />tide_level_ft:  5.78399489","tide_time: 2026-12-02 08:45:00<br />tide_level_ft:  5.24528324","tide_time: 2026-12-02 09:00:00<br />tide_level_ft:  4.69482239","tide_time: 2026-12-02 09:15:00<br />tide_level_ft:  4.14104359","tide_time: 2026-12-02 09:30:00<br />tide_level_ft:  3.59436906","tide_time: 2026-12-02 09:45:00<br />tide_level_ft:  3.06703966","tide_time: 2026-12-02 10:00:00<br />tide_level_ft:  2.57255374","tide_time: 2026-12-02 10:15:00<br />tide_level_ft:  2.12475495","tide_time: 2026-12-02 10:30:00<br />tide_level_ft:  1.73668698","tide_time: 2026-12-02 10:45:00<br />tide_level_ft:  1.41939452","tide_time: 2026-12-02 11:00:00<br />tide_level_ft:  1.18087755","tide_time: 2026-12-02 11:15:00<br />tide_level_ft:  1.02539130","tide_time: 2026-12-02 11:30:00<br />tide_level_ft:  0.95322775","tide_time: 2026-12-02 11:45:00<br />tide_level_ft:  0.96102707","tide_time: 2026-12-02 12:00:00<br />tide_level_ft:  1.04256666","tide_time: 2026-12-02 12:15:00<br />tide_level_ft:  1.18988272","tide_time: 2026-12-02 12:30:00<br />tide_level_ft:  1.39451480","tide_time: 2026-12-02 12:45:00<br />tide_level_ft:  1.64864209","tide_time: 2026-12-02 13:00:00<br />tide_level_ft:  1.94590523","tide_time: 2026-12-02 13:15:00<br />tide_level_ft:  2.28177540","tide_time: 2026-12-02 13:30:00<br />tide_level_ft:  2.65342657","tide_time: 2026-12-02 13:45:00<br />tide_level_ft:  3.05916871","tide_time: 2026-12-02 14:00:00<br />tide_level_ft:  3.49758633","tide_time: 2026-12-02 14:15:00<br />tide_level_ft:  3.96658025","tide_time: 2026-12-02 14:30:00<br />tide_level_ft:  4.46252129","tide_time: 2026-12-02 14:45:00<br />tide_level_ft:  4.97969127","tide_time: 2026-12-02 15:00:00<br />tide_level_ft:  5.51011879","tide_time: 2026-12-02 15:15:00<br />tide_level_ft:  6.04383157","tide_time: 2026-12-02 15:30:00<br />tide_level_ft:  6.56946222","tide_time: 2026-12-02 15:45:00<br />tide_level_ft:  7.07507949","tide_time: 2026-12-02 16:00:00<br />tide_level_ft:  7.54908423","tide_time: 2026-12-02 16:15:00<br />tide_level_ft:  7.98101361","tide_time: 2026-12-02 16:30:00<br />tide_level_ft:  8.36213354","tide_time: 2026-12-02 16:45:00<br />tide_level_ft:  8.68575751","tide_time: 2026-12-02 17:00:00<br />tide_level_ft:  8.94729314","tide_time: 2026-12-02 17:15:00<br />tide_level_ft:  9.14407168","tide_time: 2026-12-02 17:30:00<br />tide_level_ft:  9.27504745","tide_time: 2026-12-02 17:45:00<br />tide_level_ft:  9.34046009","tide_time: 2026-12-02 18:00:00<br />tide_level_ft:  9.34153322","tide_time: 2026-12-02 18:15:00<br />tide_level_ft:  9.28024861","tide_time: 2026-12-02 18:30:00<br />tide_level_ft:  9.15919632","tide_time: 2026-12-02 18:45:00<br />tide_level_ft:  8.98147147","tide_time: 2026-12-02 19:00:00<br />tide_level_ft:  8.75057572","tide_time: 2026-12-02 19:15:00<br />tide_level_ft:  8.47028927","tide_time: 2026-12-02 19:30:00<br />tide_level_ft:  8.14450422","tide_time: 2026-12-02 19:45:00<br />tide_level_ft:  7.77704245","tide_time: 2026-12-02 20:00:00<br />tide_level_ft:  7.37151027","tide_time: 2026-12-02 20:15:00<br />tide_level_ft:  6.93125587","tide_time: 2026-12-02 20:30:00<br />tide_level_ft:  6.45948704","tide_time: 2026-12-02 20:45:00<br />tide_level_ft:  5.95957550","tide_time: 2026-12-02 21:00:00<br />tide_level_ft:  5.43552564","tide_time: 2026-12-02 21:15:00<br />tide_level_ft:  4.89253249","tide_time: 2026-12-02 21:30:00<br />tide_level_ft:  4.33750984","tide_time: 2026-12-02 21:45:00<br />tide_level_ft:  3.77944891","tide_time: 2026-12-02 22:00:00<br />tide_level_ft:  3.22947932","tide_time: 2026-12-02 22:15:00<br />tide_level_ft:  2.70054884","tide_time: 2026-12-02 22:30:00<br />tide_level_ft:  2.20670898","tide_time: 2026-12-02 22:45:00<br />tide_level_ft:  1.76207604","tide_time: 2026-12-02 23:00:00<br />tide_level_ft:  1.37961347","tide_time: 2026-12-02 23:15:00<br />tide_level_ft:  1.06993251","tide_time: 2026-12-02 23:30:00<br />tide_level_ft:  0.84032154","tide_time: 2026-12-02 23:45:00<br />tide_level_ft:  0.69418373","tide_time: 2026-12-03 00:00:00<br />tide_level_ft:  0.63099268","tide_time: 2026-12-03 00:15:00<br />tide_level_ft:  0.64678018","tide_time: 2026-12-03 00:30:00<br />tide_level_ft:  0.73506776","tide_time: 2026-12-03 00:45:00<br />tide_level_ft:  0.88806777","tide_time: 2026-12-03 01:00:00<br />tide_level_ft:  1.09792759","tide_time: 2026-12-03 01:15:00<br />tide_level_ft:  1.35778492","tide_time: 2026-12-03 01:30:00<br />tide_level_ft:  1.66244319","tide_time: 2026-12-03 01:45:00<br />tide_level_ft:  2.00855665","tide_time: 2026-12-03 02:00:00<br />tide_level_ft:  2.39431597","tide_time: 2026-12-03 02:15:00<br />tide_level_ft:  2.81872592","tide_time: 2026-12-03 02:30:00<br />tide_level_ft:  3.28064636","tide_time: 2026-12-03 02:45:00<br />tide_level_ft:  3.77780838","tide_time: 2026-12-03 03:00:00<br />tide_level_ft:  4.30601394","tide_time: 2026-12-03 03:15:00<br />tide_level_ft:  4.85868011","tide_time: 2026-12-03 03:30:00<br />tide_level_ft:  5.42681187","tide_time: 2026-12-03 03:45:00<br />tide_level_ft:  5.99939732","tide_time: 2026-12-03 04:00:00<br />tide_level_ft:  6.56413664","tide_time: 2026-12-03 04:15:00<br />tide_level_ft:  7.10835835","tide_time: 2026-12-03 04:30:00<br />tide_level_ft:  7.61995370","tide_time: 2026-12-03 04:45:00<br />tide_level_ft:  8.08817497","tide_time: 2026-12-03 05:00:00<br />tide_level_ft:  8.50418818","tide_time: 2026-12-03 05:15:00<br />tide_level_ft:  8.86133371","tide_time: 2026-12-03 05:30:00<br />tide_level_ft:  9.15511161","tide_time: 2026-12-03 05:45:00<br />tide_level_ft:  9.38295885","tide_time: 2026-12-03 06:00:00<br />tide_level_ft:  9.54391156","tide_time: 2026-12-03 06:15:00<br />tide_level_ft:  9.63824507","tide_time: 2026-12-03 06:30:00<br />tide_level_ft:  9.66716063","tide_time: 2026-12-03 06:45:00<br />tide_level_ft:  9.63255153","tide_time: 2026-12-03 07:00:00<br />tide_level_ft:  9.53684391","tide_time: 2026-12-03 07:15:00<br />tide_level_ft:  9.38288187","tide_time: 2026-12-03 07:30:00<br />tide_level_ft:  9.17381815","tide_time: 2026-12-03 07:45:00<br />tide_level_ft:  8.91298390","tide_time: 2026-12-03 08:00:00<br />tide_level_ft:  8.60373683","tide_time: 2026-12-03 08:15:00<br />tide_level_ft:  8.24931795","tide_time: 2026-12-03 08:30:00<br />tide_level_ft:  7.85277048","tide_time: 2026-12-03 08:45:00<br />tide_level_ft:  7.41698126","tide_time: 2026-12-03 09:00:00<br />tide_level_ft:  6.94488881","tide_time: 2026-12-03 09:15:00<br />tide_level_ft:  6.43986584","tide_time: 2026-12-03 09:30:00<br />tide_level_ft:  5.90623386","tide_time: 2026-12-03 09:45:00<br />tide_level_ft:  5.34981834","tide_time: 2026-12-03 10:00:00<br />tide_level_ft:  4.77841691","tide_time: 2026-12-03 10:15:00<br />tide_level_ft:  4.20204445","tide_time: 2026-12-03 10:30:00<br />tide_level_ft:  3.63284243","tide_time: 2026-12-03 10:45:00<br />tide_level_ft:  3.08459462","tide_time: 2026-12-03 11:00:00<br />tide_level_ft:  2.57186749","tide_time: 2026-12-03 11:15:00<br />tide_level_ft:  2.10887528","tide_time: 2026-12-03 11:30:00<br />tide_level_ft:  1.70823796","tide_time: 2026-12-03 11:45:00<br />tide_level_ft:  1.37983865","tide_time: 2026-12-03 12:00:00<br />tide_level_ft:  1.12998439","tide_time: 2026-12-03 12:15:00<br />tide_level_ft:  0.96102781","tide_time: 2026-12-03 12:30:00<br />tide_level_ft:  0.87152632","tide_time: 2026-12-03 12:45:00<br />tide_level_ft:  0.85691418","tide_time: 2026-12-03 13:00:00<br />tide_level_ft:  0.91056391","tide_time: 2026-12-03 13:15:00<br />tide_level_ft:  1.02503751","tide_time: 2026-12-03 13:30:00<br />tide_level_ft:  1.19329126","tide_time: 2026-12-03 13:45:00<br />tide_level_ft:  1.40960983","tide_time: 2026-12-03 14:00:00<br />tide_level_ft:  1.67010283","tide_time: 2026-12-03 14:15:00<br />tide_level_ft:  1.97268762","tide_time: 2026-12-03 14:30:00<br />tide_level_ft:  2.31658801","tide_time: 2026-12-03 14:45:00<br />tide_level_ft:  2.70147452","tide_time: 2026-12-03 15:00:00<br />tide_level_ft:  3.12644088","tide_time: 2026-12-03 15:15:00<br />tide_level_ft:  3.58903699","tide_time: 2026-12-03 15:30:00<br />tide_level_ft:  4.08455856","tide_time: 2026-12-03 15:45:00<br />tide_level_ft:  4.60573329","tide_time: 2026-12-03 16:00:00<br />tide_level_ft:  5.14285739","tide_time: 2026-12-03 16:15:00<br />tide_level_ft:  5.68434463","tide_time: 2026-12-03 16:30:00<br />tide_level_ft:  6.21757215","tide_time: 2026-12-03 16:45:00<br />tide_level_ft:  6.72985929","tide_time: 2026-12-03 17:00:00<br />tide_level_ft:  7.20940530","tide_time: 2026-12-03 17:15:00<br />tide_level_ft:  7.64603835","tide_time: 2026-12-03 17:30:00<br />tide_level_ft:  8.03168226","tide_time: 2026-12-03 17:45:00<br />tide_level_ft:  8.36051449","tide_time: 2026-12-03 18:00:00<br />tide_level_ft:  8.62885193","tide_time: 2026-12-03 18:15:00<br />tide_level_ft:  8.83484643","tide_time: 2026-12-03 18:30:00<br />tide_level_ft:  8.97809133","tide_time: 2026-12-03 18:45:00<br />tide_level_ft:  9.05923226","tide_time: 2026-12-03 19:00:00<br />tide_level_ft:  9.07964638","tide_time: 2026-12-03 19:15:00<br />tide_level_ft:  9.04121519","tide_time: 2026-12-03 19:30:00<br />tide_level_ft:  8.94617961","tide_time: 2026-12-03 19:45:00<br />tide_level_ft:  8.79704293","tide_time: 2026-12-03 20:00:00<br />tide_level_ft:  8.59648359","tide_time: 2026-12-03 20:15:00<br />tide_level_ft:  8.34725464","tide_time: 2026-12-03 20:30:00<br />tide_level_ft:  8.05207411","tide_time: 2026-12-03 20:45:00<br />tide_level_ft:  7.71353926","tide_time: 2026-12-03 21:00:00<br />tide_level_ft:  7.33411693","tide_time: 2026-12-03 21:15:00<br />tide_level_ft:  6.91626274","tide_time: 2026-12-03 21:30:00<br />tide_level_ft:  6.46270064","tide_time: 2026-12-03 21:45:00<br />tide_level_ft:  5.97685434","tide_time: 2026-12-03 22:00:00<br />tide_level_ft:  5.46337316","tide_time: 2026-12-03 22:15:00<br />tide_level_ft:  4.92865023","tide_time: 2026-12-03 22:30:00<br />tide_level_ft:  4.38120414","tide_time: 2026-12-03 22:45:00<br />tide_level_ft:  3.83179719","tide_time: 2026-12-03 23:00:00<br />tide_level_ft:  3.29319693","tide_time: 2026-12-03 23:15:00<br />tide_level_ft:  2.77955032","tide_time: 2026-12-03 23:30:00<br />tide_level_ft:  2.30541743","tide_time: 2026-12-03 23:45:00<br />tide_level_ft:  1.88458941","tide_time: 2026-12-04 00:00:00<br />tide_level_ft:  1.52887350","tide_time: 2026-12-04 00:15:00<br />tide_level_ft:  1.24705197","tide_time: 2026-12-04 00:30:00<br />tide_level_ft:  1.04420403","tide_time: 2026-12-04 00:45:00<br />tide_level_ft:  0.92152013","tide_time: 2026-12-04 01:00:00<br />tide_level_ft:  0.87664919","tide_time: 2026-12-04 01:15:00<br />tide_level_ft:  0.90451734","tide_time: 2026-12-04 01:30:00<br />tide_level_ft:  0.99846484","tide_time: 2026-12-04 01:45:00<br />tide_level_ft:  1.15148483","tide_time: 2026-12-04 02:00:00<br />tide_level_ft:  1.35732845","tide_time: 2026-12-04 02:15:00<br />tide_level_ft:  1.61126981","tide_time: 2026-12-04 02:30:00<br />tide_level_ft:  1.91039539","tide_time: 2026-12-04 02:45:00<br />tide_level_ft:  2.25338120","tide_time: 2026-12-04 03:00:00<br />tide_level_ft:  2.63982541","tide_time: 2026-12-04 03:15:00<br />tide_level_ft:  3.06929299","tide_time: 2026-12-04 03:30:00<br />tide_level_ft:  3.54028274","tide_time: 2026-12-04 03:45:00<br />tide_level_ft:  4.04933618","tide_time: 2026-12-04 04:00:00<br />tide_level_ft:  4.59047145","tide_time: 2026-12-04 04:15:00<br />tide_level_ft:  5.15505240","tide_time: 2026-12-04 04:30:00<br />tide_level_ft:  5.73211196","tide_time: 2026-12-04 04:45:00<br />tide_level_ft:  6.30905835","tide_time: 2026-12-04 05:00:00<br />tide_level_ft:  6.87262326","tide_time: 2026-12-04 05:15:00<br />tide_level_ft:  7.40987556","tide_time: 2026-12-04 05:30:00<br />tide_level_ft:  7.90912778","tide_time: 2026-12-04 05:45:00<br />tide_level_ft:  8.36060142","tide_time: 2026-12-04 06:00:00<br />tide_level_ft:  8.75677945","tide_time: 2026-12-04 06:15:00<br />tide_level_ft:  9.09244403","tide_time: 2026-12-04 06:30:00<br />tide_level_ft:  9.36445786","tide_time: 2026-12-04 06:45:00<br />tide_level_ft:  9.57138605","tide_time: 2026-12-04 07:00:00<br />tide_level_ft:  9.71306576","tide_time: 2026-12-04 07:15:00<br />tide_level_ft:  9.79021418","tide_time: 2026-12-04 07:30:00<br />tide_level_ft:  9.80413033","tide_time: 2026-12-04 07:45:00<br />tide_level_ft:  9.75650434","tide_time: 2026-12-04 08:00:00<br />tide_level_ft:  9.64931266","tide_time: 2026-12-04 08:15:00<br />tide_level_ft:  9.48475803","tide_time: 2026-12-04 08:30:00<br />tide_level_ft:  9.26521447","tide_time: 2026-12-04 08:45:00<br />tide_level_ft:  8.99315655","tide_time: 2026-12-04 09:00:00<br />tide_level_ft:  8.67108107","tide_time: 2026-12-04 09:15:00<br />tide_level_ft:  8.30145772","tide_time: 2026-12-04 09:30:00<br />tide_level_ft:  7.88676041","tide_time: 2026-12-04 09:45:00<br />tide_level_ft:  7.42962699","tide_time: 2026-12-04 10:00:00<br />tide_level_ft:  6.93316943","tide_time: 2026-12-04 10:15:00<br />tide_level_ft:  6.40141412","tide_time: 2026-12-04 10:30:00<br />tide_level_ft:  5.83980456","tide_time: 2026-12-04 10:45:00<br />tide_level_ft:  5.25565861","tide_time: 2026-12-04 11:00:00<br />tide_level_ft:  4.65845410","tide_time: 2026-12-04 11:15:00<br />tide_level_ft:  4.05982722","tide_time: 2026-12-04 11:30:00<br />tide_level_ft:  3.47321032","tide_time: 2026-12-04 11:45:00<br />tide_level_ft:  2.91310234","tide_time: 2026-12-04 12:00:00<br />tide_level_ft:  2.39404259","tide_time: 2026-12-04 12:15:00<br />tide_level_ft:  1.92943022","tide_time: 2026-12-04 12:30:00<br />tide_level_ft:  1.53037859","tide_time: 2026-12-04 12:45:00<br />tide_level_ft:  1.20480483","tide_time: 2026-12-04 13:00:00<br />tide_level_ft:  0.95692304","tide_time: 2026-12-04 13:15:00<br />tide_level_ft:  0.78724041","tide_time: 2026-12-04 13:30:00<br />tide_level_ft:  0.69306210","tide_time: 2026-12-04 13:45:00<br />tide_level_ft:  0.66941178","tide_time: 2026-12-04 14:00:00<br />tide_level_ft:  0.71019246","tide_time: 2026-12-04 14:15:00<br />tide_level_ft:  0.80936389","tide_time: 2026-12-04 14:30:00<br />tide_level_ft:  0.96191077","tide_time: 2026-12-04 14:45:00<br />tide_level_ft:  1.16442001","tide_time: 2026-12-04 15:00:00<br />tide_level_ft:  1.41516685","tide_time: 2026-12-04 15:15:00<br />tide_level_ft:  1.71371183","tide_time: 2026-12-04 15:30:00<br />tide_level_ft:  2.06011028","tide_time: 2026-12-04 15:45:00<br />tide_level_ft:  2.45391342","tide_time: 2026-12-04 16:00:00<br />tide_level_ft:  2.89317783","tide_time: 2026-12-04 16:15:00<br />tide_level_ft:  3.37369248","tide_time: 2026-12-04 16:30:00<br />tide_level_ft:  3.88858105","tide_time: 2026-12-04 16:45:00<br />tide_level_ft:  4.42835633","tide_time: 2026-12-04 17:00:00<br />tide_level_ft:  4.98140961","tide_time: 2026-12-04 17:15:00<br />tide_level_ft:  5.53483406","tide_time: 2026-12-04 17:30:00<br />tide_level_ft:  6.07542236","tide_time: 2026-12-04 17:45:00<br />tide_level_ft:  6.59065831","tide_time: 2026-12-04 18:00:00<br />tide_level_ft:  7.06953964","tide_time: 2026-12-04 18:15:00<br />tide_level_ft:  7.50311971","tide_time: 2026-12-04 18:30:00<br />tide_level_ft:  7.88472318","tide_time: 2026-12-04 18:45:00<br />tide_level_ft:  8.20986053","tide_time: 2026-12-04 19:00:00<br />tide_level_ft:  8.47592028","tide_time: 2026-12-04 19:15:00<br />tide_level_ft:  8.68174679","tide_time: 2026-12-04 19:30:00<br />tide_level_ft:  8.82721136","tide_time: 2026-12-04 19:45:00<br />tide_level_ft:  8.91285807","tide_time: 2026-12-04 20:00:00<br />tide_level_ft:  8.93966545","tide_time: 2026-12-04 20:15:00<br />tide_level_ft:  8.90892158","tide_time: 2026-12-04 20:30:00<br />tide_level_ft:  8.82217790","tide_time: 2026-12-04 20:45:00<br />tide_level_ft:  8.68123313","tide_time: 2026-12-04 21:00:00<br />tide_level_ft:  8.48810638","tide_time: 2026-12-04 21:15:00<br />tide_level_ft:  8.24498284","tide_time: 2026-12-04 21:30:00<br />tide_level_ft:  7.95414698","tide_time: 2026-12-04 21:45:00<br />tide_level_ft:  7.61794581","tide_time: 2026-12-04 22:00:00<br />tide_level_ft:  7.23883636","tide_time: 2026-12-04 22:15:00<br />tide_level_ft:  6.81956281","tide_time: 2026-12-04 22:30:00<br />tide_level_ft:  6.36347807","tide_time: 2026-12-04 22:45:00<br />tide_level_ft:  5.87498003","tide_time: 2026-12-04 23:00:00<br />tide_level_ft:  5.35998586","tide_time: 2026-12-04 23:15:00<br />tide_level_ft:  4.82633230","tide_time: 2026-12-04 23:30:00<br />tide_level_ft:  4.28397834","tide_time: 2026-12-04 23:45:00<br />tide_level_ft:  3.74490531","tide_time: 2026-12-05 00:00:00<br />tide_level_ft:  3.22265835","tide_time: 2026-12-05 00:15:00<br />tide_level_ft:  2.73154306","tide_time: 2026-12-05 00:30:00<br />tide_level_ft:  2.28556704","tide_time: 2026-12-05 00:45:00<br />tide_level_ft:  1.89728127","tide_time: 2026-12-05 01:00:00<br />tide_level_ft:  1.57671301","tide_time: 2026-12-05 01:15:00<br />tide_level_ft:  1.33058036","tide_time: 2026-12-05 01:30:00<br />tide_level_ft:  1.16193612","tide_time: 2026-12-05 01:45:00<br />tide_level_ft:  1.07031211","tide_time: 2026-12-05 02:00:00<br />tide_level_ft:  1.05233954","tide_time: 2026-12-05 02:15:00<br />tide_level_ft:  1.10272783","tide_time: 2026-12-05 02:30:00<br />tide_level_ft:  1.21541189","tide_time: 2026-12-05 02:45:00<br />tide_level_ft:  1.38464483","tide_time: 2026-12-05 03:00:00<br />tide_level_ft:  1.60582509","tide_time: 2026-12-05 03:15:00<br />tide_level_ft:  1.87590388","tide_time: 2026-12-05 03:30:00<br />tide_level_ft:  2.19330688","tide_time: 2026-12-05 03:45:00<br />tide_level_ft:  2.55740599","tide_time: 2026-12-05 04:00:00<br />tide_level_ft:  2.96766907","tide_time: 2026-12-05 04:15:00<br />tide_level_ft:  3.42267963","tide_time: 2026-12-05 04:30:00<br />tide_level_ft:  3.91924074","tide_time: 2026-12-05 04:45:00<br />tide_level_ft:  4.45175379","tide_time: 2026-12-05 05:00:00<br />tide_level_ft:  5.01200068","tide_time: 2026-12-05 05:15:00<br />tide_level_ft:  5.58937155","tide_time: 2026-12-05 05:30:00<br />tide_level_ft:  6.17148921","tide_time: 2026-12-05 05:45:00<br />tide_level_ft:  6.74510556","tide_time: 2026-12-05 06:00:00<br />tide_level_ft:  7.29710092","tide_time: 2026-12-05 06:15:00<br />tide_level_ft:  7.81541044","tide_time: 2026-12-05 06:30:00<br />tide_level_ft:  8.28973285","tide_time: 2026-12-05 06:45:00<br />tide_level_ft:  8.71193510","tide_time: 2026-12-05 07:00:00<br />tide_level_ft:  9.07613640","tide_time: 2026-12-05 07:15:00<br />tide_level_ft:  9.37852045","tide_time: 2026-12-05 07:30:00<br />tide_level_ft:  9.61697028","tide_time: 2026-12-05 07:45:00<br />tide_level_ft:  9.79063750","tide_time: 2026-12-05 08:00:00<br />tide_level_ft:  9.89954654","tide_time: 2026-12-05 08:15:00<br />tide_level_ft:  9.94430043","tide_time: 2026-12-05 08:30:00<br />tide_level_ft:  9.92591031","tide_time: 2026-12-05 08:45:00<br />tide_level_ft:  9.84572905","tide_time: 2026-12-05 09:00:00<br />tide_level_ft:  9.70544251","tide_time: 2026-12-05 09:15:00<br />tide_level_ft:  9.50706581","tide_time: 2026-12-05 09:30:00<br />tide_level_ft:  9.25290751","tide_time: 2026-12-05 09:45:00<br />tide_level_ft:  8.94549447","tide_time: 2026-12-05 10:00:00<br />tide_level_ft:  8.58748386","tide_time: 2026-12-05 10:15:00<br />tide_level_ft:  8.18161433","tide_time: 2026-12-05 10:30:00<br />tide_level_ft:  7.73075526","tide_time: 2026-12-05 10:45:00<br />tide_level_ft:  7.23809746","tide_time: 2026-12-05 11:00:00<br />tide_level_ft:  6.70749240","tide_time: 2026-12-05 11:15:00<br />tide_level_ft:  6.14389925","tide_time: 2026-12-05 11:30:00<br />tide_level_ft:  5.55385226","tide_time: 2026-12-05 11:45:00<br />tide_level_ft:  4.94583003","tide_time: 2026-12-05 12:00:00<br />tide_level_ft:  4.33040340","tide_time: 2026-12-05 12:15:00<br />tide_level_ft:  3.72006550","tide_time: 2026-12-05 12:30:00<br />tide_level_ft:  3.12870287","tide_time: 2026-12-05 12:45:00<br />tide_level_ft:  2.57073932","tide_time: 2026-12-05 13:00:00<br />tide_level_ft:  2.06005929","tide_time: 2026-12-05 13:15:00<br />tide_level_ft:  1.60887606","tide_time: 2026-12-05 13:30:00<br />tide_level_ft:  1.22673745","tide_time: 2026-12-05 13:45:00<br />tide_level_ft:  0.91984938","tide_time: 2026-12-05 14:00:00<br />tide_level_ft:  0.69084536","tide_time: 2026-12-05 14:15:00<br />tide_level_ft:  0.53904764","tide_time: 2026-12-05 14:30:00<br />tide_level_ft:  0.46117052","tide_time: 2026-12-05 14:45:00<br />tide_level_ft:  0.45232777","tide_time: 2026-12-05 15:00:00<br />tide_level_ft:  0.50714553","tide_time: 2026-12-05 15:15:00<br />tide_level_ft:  0.62076108","tide_time: 2026-12-05 15:30:00<br />tide_level_ft:  0.78951374","tide_time: 2026-12-05 15:45:00<br />tide_level_ft:  1.01120029","tide_time: 2026-12-05 16:00:00<br />tide_level_ft:  1.28485944","tide_time: 2026-12-05 16:15:00<br />tide_level_ft:  1.61014933","tide_time: 2026-12-05 16:30:00<br />tide_level_ft:  1.98646533","tide_time: 2026-12-05 16:45:00<br />tide_level_ft:  2.41199635","tide_time: 2026-12-05 17:00:00<br />tide_level_ft:  2.88292565","tide_time: 2026-12-05 17:15:00<br />tide_level_ft:  3.39294626","tide_time: 2026-12-05 17:30:00<br />tide_level_ft:  3.93319065","tide_time: 2026-12-05 17:45:00<br />tide_level_ft:  4.49258661","tide_time: 2026-12-05 18:00:00<br />tide_level_ft:  5.05856506","tide_time: 2026-12-05 18:15:00<br />tide_level_ft:  5.61798072","tide_time: 2026-12-05 18:30:00<br />tide_level_ft:  6.15807447","tide_time: 2026-12-05 18:45:00<br />tide_level_ft:  6.66731373","tide_time: 2026-12-05 19:00:00<br />tide_level_ft:  7.13598731","tide_time: 2026-12-05 19:15:00<br />tide_level_ft:  7.55649450","tide_time: 2026-12-05 19:30:00<br />tide_level_ft:  7.92333667","tide_time: 2026-12-05 19:45:00<br />tide_level_ft:  8.23287782","tide_time: 2026-12-05 20:00:00<br />tide_level_ft:  8.48297553","tide_time: 2026-12-05 20:15:00<br />tide_level_ft:  8.67258994","tide_time: 2026-12-05 20:30:00<br />tide_level_ft:  8.80145722","tide_time: 2026-12-05 20:45:00<br />tide_level_ft:  8.86987479","tide_time: 2026-12-05 21:00:00<br />tide_level_ft:  8.87860068","tide_time: 2026-12-05 21:15:00<br />tide_level_ft:  8.82883220","tide_time: 2026-12-05 21:30:00<br />tide_level_ft:  8.72221034","tide_time: 2026-12-05 21:45:00<br />tide_level_ft:  8.56079947","tide_time: 2026-12-05 22:00:00<br />tide_level_ft:  8.34701504","tide_time: 2026-12-05 22:15:00<br />tide_level_ft:  8.08350683","tide_time: 2026-12-05 22:30:00<br />tide_level_ft:  7.77303864","tide_time: 2026-12-05 22:45:00<br />tide_level_ft:  7.41842697","tide_time: 2026-12-05 23:00:00<br />tide_level_ft:  7.02260055","tide_time: 2026-12-05 23:15:00<br />tide_level_ft:  6.58881928","tide_time: 2026-12-05 23:30:00<br />tide_level_ft:  6.12104787","tide_time: 2026-12-05 23:45:00<br />tide_level_ft:  5.62442841"],"type":"scatter","mode":"lines","line":{"width":1.8897637795275593,"color":"rgba(0,0,0,1)","dash":"solid"},"hoveron":"points","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null},{"x":[1796028300,1796049900,1796072400,1796094900,1796118300,1796139900,1796162400,1796184900,1796208300,1796229900,1796253300,1796274900,1796298300,1796320800,1796343300,1796364900,1796388300,1796410800,1796433300,1796454900,1796477400,1796500800,1796523300],"y":[9.4717098356101008,0.8183133298746369,10.193307142149706,-0.039571892306716129,9.456654200187403,0.95508852829870539,9.7199549174434914,0.3312084450332658,9.5217776587790492,0.96102706967140128,9.2802486114515403,0.64678018149004435,9.632551525323036,0.91056391367164957,9.0412151888610541,0.90451733869619333,9.7565043391581021,0.71019246444830386,8.9089215809871156,1.1027278276220227,9.9259103098851806,0.50714553483381308,8.8288321955078004],"text":["tide_time: 2026-11-30 03:45:00<br />tide_level_ft:  9.47170984<br />highlow: Low","tide_time: 2026-11-30 09:45:00<br />tide_level_ft:  0.81831333<br />highlow: High","tide_time: 2026-11-30 16:00:00<br />tide_level_ft: 10.19330714<br />highlow: Low","tide_time: 2026-11-30 22:15:00<br />tide_level_ft: -0.03957189<br />highlow: High","tide_time: 2026-12-01 04:45:00<br />tide_level_ft:  9.45665420<br />highlow: Low","tide_time: 2026-12-01 10:45:00<br />tide_level_ft:  0.95508853<br />highlow: High","tide_time: 2026-12-01 17:00:00<br />tide_level_ft:  9.71995492<br />highlow: Low","tide_time: 2026-12-01 23:15:00<br />tide_level_ft:  0.33120845<br />highlow: High","tide_time: 2026-12-02 05:45:00<br />tide_level_ft:  9.52177766<br />highlow: Low","tide_time: 2026-12-02 11:45:00<br />tide_level_ft:  0.96102707<br />highlow: High","tide_time: 2026-12-02 18:15:00<br />tide_level_ft:  9.28024861<br />highlow: Low","tide_time: 2026-12-03 00:15:00<br />tide_level_ft:  0.64678018<br />highlow: High","tide_time: 2026-12-03 06:45:00<br />tide_level_ft:  9.63255153<br />highlow: Low","tide_time: 2026-12-03 13:00:00<br />tide_level_ft:  0.91056391<br />highlow: High","tide_time: 2026-12-03 19:15:00<br />tide_level_ft:  9.04121519<br />highlow: Low","tide_time: 2026-12-04 01:15:00<br />tide_level_ft:  0.90451734<br />highlow: High","tide_time: 2026-12-04 07:45:00<br />tide_level_ft:  9.75650434<br />highlow: Low","tide_time: 2026-12-04 14:00:00<br />tide_level_ft:  0.71019246<br />highlow: High","tide_time: 2026-12-04 20:15:00<br />tide_level_ft:  8.90892158<br />highlow: Low","tide_time: 2026-12-05 02:15:00<br />tide_level_ft:  1.10272783<br />highlow: High","tide_time: 2026-12-05 08:30:00<br />tide_level_ft:  9.92591031<br />highlow: Low","tide_time: 2026-12-05 15:00:00<br />tide_level_ft:  0.50714553<br />highlow: High","tide_time: 2026-12-05 21:15:00<br />tide_level_ft:  8.82883220<br />highlow: Low"],"type":"scatter","mode":"markers","marker":{"autocolorscale":false,"color":["rgba(160,32,240,1)","rgba(255,165,0,1)","rgba(160,32,240,1)","rgba(255,165,0,1)","rgba(160,32,240,1)","rgba(255,165,0,1)","rgba(160,32,240,1)","rgba(255,165,0,1)","rgba(160,32,240,1)","rgba(255,165,0,1)","rgba(160,32,240,1)","rgba(255,165,0,1)","rgba(160,32,240,1)","rgba(255,165,0,1)","rgba(160,32,240,1)","rgba(255,165,0,1)","rgba(160,32,240,1)","rgba(255,165,0,1)","rgba(160,32,240,1)","rgba(255,165,0,1)","rgba(160,32,240,1)","rgba(255,165,0,1)","rgba(160,32,240,1)"],"opacity":1,"size":5.6692913385826778,"symbol":"circle","line":{"width":1.8897637795275593,"color":["rgba(160,32,240,1)","rgba(255,165,0,1)","rgba(160,32,240,1)","rgba(255,165,0,1)","rgba(160,32,240,1)","rgba(255,165,0,1)","rgba(160,32,240,1)","rgba(255,165,0,1)","rgba(160,32,240,1)","rgba(255,165,0,1)","rgba(160,32,240,1)","rgba(255,165,0,1)","rgba(160,32,240,1)","rgba(255,165,0,1)","rgba(160,32,240,1)","rgba(255,165,0,1)","rgba(160,32,240,1)","rgba(255,165,0,1)","rgba(160,32,240,1)","rgba(255,165,0,1)","rgba(160,32,240,1)","rgba(255,165,0,1)","rgba(160,32,240,1)"]}},"hoveron":"points","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null},{"x":[1795988925,1796558175],"y":[0,0],"text":"yintercept: 0","type":"scatter","mode":"lines","line":{"width":1.8897637795275593,"color":"rgba(255,0,0,1)","dash":"dash"},"hoveron":"points","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null}],"layout":{"margin":{"t":23.305936073059364,"r":7.3059360730593621,"b":63.561643835616451,"l":48.949771689497723},"plot_bgcolor":"rgba(255,255,255,1)","paper_bgcolor":"rgba(255,255,255,1)","font":{"color":"rgba(0,0,0,1)","family":"","size":14.611872146118724},"xaxis":{"domain":[0,1],"automargin":true,"type":"linear","autorange":false,"range":[1795988925,1796558175],"tickmode":"array","ticktext":["Sun 22:00","Mon 04:00","Mon 10:00","Mon 16:00","Mon 22:00","Tue 04:00","Tue 10:00","Tue 16:00","Tue 22:00","Wed 04:00","Wed 10:00","Wed 16:00","Wed 22:00","Thu 04:00","Thu 10:00","Thu 16:00","Thu 22:00","Fri 04:00","Fri 10:00","Fri 16:00","Fri 22:00","Sat 04:00","Sat 10:00","Sat 16:00","Sat 22:00","Sun 04:00"],"tickvals":[1796007600,1796029200,1796050800,1796072400,1796094000,1796115600,1796137200,1796158800,1796180400,1796202000,1796223600,1796245200,1796266800,1796288400,1796310000,1796331600,1796353200,1796374800,1796396400,1796418000,1796439600,1796461200,1796482800,1796504400,1796526000,1796547600],"categoryorder":"array","categoryarray":["Sun 22:00","Mon 04:00","Mon 10:00","Mon 16:00","Mon 22:00","Tue 04:00","Tue 10:00","Tue 16:00","Tue 22:00","Wed 04:00","Wed 10:00","Wed 16:00","Wed 22:00","Thu 04:00","Thu 10:00","Thu 16:00","Thu 22:00","Fri 04:00","Fri 10:00","Fri 16:00","Fri 22:00","Sat 04:00","Sat 10:00","Sat 16:00","Sat 22:00","Sun 04:00"],"nticks":null,"ticks":"outside","tickcolor":"rgba(51,51,51,1)","ticklen":3.6529680365296811,"tickwidth":0.66417600664176002,"showticklabels":true,"tickfont":{"color":"rgba(77,77,77,1)","family":"","size":11.68949771689498},"tickangle":90,"showline":false,"linecolor":null,"linewidth":0,"showgrid":true,"gridcolor":"rgba(235,235,235,1)","gridwidth":0.66417600664176002,"zeroline":false,"anchor":"y","title":{"text":"","font":{"color":"rgba(0,0,0,1)","family":"","size":14.611872146118724}},"hoverformat":".2f"},"yaxis":{"domain":[0,1],"automargin":true,"type":"linear","autorange":false,"range":[-0.56542442369621337,10.764452738314542],"tickmode":"array","ticktext":["0.0","2.5","5.0","7.5","10.0"],"tickvals":[0,2.5,5,7.5000000000000009,10],"categoryorder":"array","categoryarray":["0.0","2.5","5.0","7.5","10.0"],"nticks":null,"ticks":"outside","tickcolor":"rgba(51,51,51,1)","ticklen":3.6529680365296811,"tickwidth":0.66417600664176002,"showticklabels":true,"tickfont":{"color":"rgba(77,77,77,1)","family":"","size":11.68949771689498},"tickangle":-0,"showline":false,"linecolor":null,"linewidth":0,"showgrid":true,"gridcolor":"rgba(235,235,235,1)","gridwidth":0.66417600664176002,"zeroline":false,"anchor":"x","title":{"text":"Tide Height (ft)","font":{"color":"rgba(0,0,0,1)","family":"","size":14.611872146118724}},"hoverformat":".2f"},"shapes":[{"type":"rect","fillcolor":"rgba(255,255,255,1)","line":{"color":"rgba(51,51,51,1)","width":0.66417600664176002,"linetype":"solid"},"yref":"paper","xref":"paper","layer":"below","x0":0,"x1":1,"y0":0,"y1":1}],"showlegend":false,"legend":{"bgcolor":"rgba(255,255,255,1)","bordercolor":"transparent","borderwidth":1.8897637795275593,"font":{"color":"rgba(0,0,0,1)","family":"","size":11.68949771689498},"title":{"text":"","font":{"color":"rgba(0,0,0,1)","family":"","size":14.611872146118724}}},"hovermode":"closest","barmode":"relative"},"config":{"doubleClick":"reset","modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"source":"A","attrs":{"1b373c0c8ece":{"x":{},"y":{},"type":"scatter"},"1b3720098728":{"x":{},"y":{},"colour":{}},"1b3748fd20a3":{"yintercept":{}}},"cur_data":"1b373c0c8ece","visdat":{"1b373c0c8ece":["function (y) ","x"],"1b3720098728":["function (y) ","x"],"1b3748fd20a3":["function (y) ","x"]},"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+<p>In this week we will discuss fisheries biology and ecology. We’re going to look at fishing from the perspective of marine ecology - what does it do, how does it work, how can we see ourselves as members of an ecosystem, and how is fisheries management adapting to a rapidly changing world.</p>
+</section>
+<section id="lecture-slides" class="level2">
+<h2 class="anchored" data-anchor-id="lecture-slides">👨‍🏫 Lecture Slides</h2>
+<p>You can find the powerpoint file of the slides <a href="https://files.celp-lab.org/biol311/lectures/13_fishing.pptx">here</a>.</p>
+</section>
+<section id="coursework" class="level2">
+<h2 class="anchored" data-anchor-id="coursework">✍️ Coursework</h2>
+<p>This is a fun week, full of people who disagree with each other in fairly fundamental ways. As a background, read <a href="https://files.celp-lab.org/biol311/readings/fishing/Hilborn_et_al_2003_annurev.energy.28.050302.105509.pdf">this wonderful review by Ray Hilborn and colleagues</a>. BUT temper your enthusiasm with <a href="https://files.celp-lab.org/biol311/readings/fishing/myers_worm_nature_2003.pdf">this piece from Boris Worm and Ram Meyers from the same year</a> (it’s short).</p>
+<p>Did they ever figure it out? Where are we now? Who knows! Will reveal at Lecture!</p>
+<p>As for Wednesday, read <a href="https://files.celp-lab.org/biol311/readings/fishing/Ovando%20et%20al.%20-%202021%20-%20Assessing%20the%20population-level%20conservation%20effects%20of%20marine%20protected%20areas.pdf">Ovando et al 2021</a> and I look forward to a spirited discussion!</p>
+</section>
+<section id="would-you-like-to-know-more" class="level2">
+<h2 class="anchored" data-anchor-id="would-you-like-to-know-more">🧠🐛❓ Would you like to know more?</h2>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">📚 References</h2>
+<div id="refs" role="list">
+
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("^(?:http:|https:)\/\/(?:biol311\.github\.io\/|localhost)");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+            // default icon
+            link.classList.add("external");
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../../../2026/weeks/urban_ecology/page.html" class="pagination-link" aria-label="Week 12 - Marine Urban Ecology: 11/21/2026">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Week 12 - Marine Urban Ecology: 11/21/2026</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../../../2026/weeks/climate_change/page.html" class="pagination-link" aria-label="Week 14 - Climate Change: 12/7/2026">
+        <span class="nav-page-text">Week 14 - Climate Change: 12/7/2026</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Copyright 2026<br> Website made using <a href="https://github.com/jonjoncardoso/quarto-template-for-university-courses">Jon Cardoso-Silva’s template</a><br> <a href="http://github.com/biol311/biol311.github.io"><i class="fa-brands fa-github" aria-label="github"></i></a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
