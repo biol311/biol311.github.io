@@ -156,7 +156,10 @@ website:
            contents:
              - href: 2026/weeks/fish_and_fisheries/page.qmd
                text: 👨‍🏫 Lecture Material    
- 
+               
+         - href: 2026/labs/project/15 minute talk.pptx
+           text: "Week 13 🌊 How to Give a 15 Minute Talk"
+            
          - href: 2026/weeks/climate_change/page.qmd
            text: "Week 14 - Climate Change: 12/7/2026"
            contents:
