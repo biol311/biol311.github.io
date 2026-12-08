@@ -30,6 +30,8 @@ Your proposal should have in it:
 
 **Final Talk:** At the end of the semester (date TBD in class), you will be asked to give a 15 minute talk (as a group) on your project. We will give a demo on how to build one of these talks in your next to last lab session of the semester. However, I have presented a rubric below that gives you a general outline of expectations. This should be a talk suitable for presenting at a student research conference – which you might be able to do next semester!  
 
+**Reflection:** After your final talk, I would like you to submit a reflection on your process. I will post a link on canva for you to submit [this form filled out](./biol312_final_project_self_reflection.docx)
+
 **Grading:** As always, read this. If your talk satisfies the whole thing, then you should get an A! Practice practice practice before the day of!
 
 *Talk (30 pts)*   
@@ -39,5 +41,6 @@ Did the methods address the hypothesis? 5 pts.
 Were the presentation of results clear and easy to discern the main message? 5 pts.   
 Was the conclusion supported by the data? 5 pts.   
 Was it tied together well - a clear take-home? 5 pts.   
+Modifications from Reflection - 15 points
 
 
